@@ -1,0 +1,30 @@
+.sfpp-guide{margin:1rem 0 1.15rem;color:#18372d}
+.sfpp-guide details{max-width:43rem;background:#fffefa;border:1px solid #c1d8c8;border-radius:1.05rem;box-shadow:0 7px 22px #1a483915}
+.sfpp-guide details[open]{max-width:none}
+.sfpp-guide-toggle{position:relative;list-style:none;display:flex;align-items:center;gap:.75rem;min-height:64px;padding:10px 16px;border-radius:1rem;background:linear-gradient(118deg,#85dd9b 1%,#a2edc3 43%,#ddf183 100%);color:#102c24;cursor:pointer;isolation:isolate;box-sizing:border-box}
+.sfpp-guide-toggle::-webkit-details-marker{display:none}
+.sfpp-guide-toggle::marker{content:""}
+.sfpp-guide-toggle:hover{background:linear-gradient(118deg,#9be6a9 1%,#b2f1cb 43%,#e6f599 100%)}
+.sfpp-guide-toggle strong,.sfpp-guide-sub{display:block;line-height:1.3}
+.sfpp-guide-toggle strong{font-size:1.12rem}
+.sfpp-guide-sub{color:#254a3b;font-size:.9rem}
+.sfpp-guide-icon{position:relative;display:grid;place-items:center;flex:none;width:2.2rem;height:2.2rem;border:1px solid #247257;border-radius:50%;background:#fffefa;color:#155e47;font-size:1.45rem}
+.sfpp-guide-chevron{margin-left:auto;line-height:1;font-size:1.25rem}
+.sfpp-guide details[open] .sfpp-guide-chevron{transform:rotate(180deg)}
+.sfpp-guide details:not([open]) .sfpp-guide-toggle.sfpp-guide-intro .sfpp-guide-icon::after{position:absolute;inset:0;border:2px solid #09765b;border-radius:inherit;content:"";pointer-events:none;opacity:0;animation:sfpp-guide-welcome 1.2s ease-out 2 .18s}
+@keyframes sfpp-guide-welcome{0%{opacity:0;transform:scale(1)}28%{opacity:.55}100%{opacity:0;transform:scale(1.36)}}
+.sfpp-guide-body{padding:13px 15px 16px}
+.sfpp-guide-body>p{margin:.2rem 0 .8rem;color:#314b41}
+.sfpp-guide-grid{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.sfpp-guide-grid>li{border:1px solid #d6e4d9;border-radius:12px;padding:11px 12px;background:#f8fbf7;min-width:0;display:flex;flex-direction:column}
+.sfpp-guide-grid h2{font-size:1.02rem;line-height:1.3;margin:0;color:#16372e}
+.sfpp-guide-grid p{font-size:.91rem;line-height:1.4;margin:.35rem 0 .5rem}
+.sfpp-guide-actions{margin-top:auto;display:flex;align-items:flex-start;flex-direction:column}
+.sfpp-guide-actions a,.sfpp-guide-actions button{border:0;background:transparent;min-height:44px;display:inline-flex;align-items:center;gap:.25rem;padding:3px 0;text-decoration:underline;text-underline-offset:3px;color:#164e3b;text-align:left;font:inherit;font-size:.88rem;font-weight:650;cursor:pointer}
+.sfpp-guide-actions button[hidden]{display:none}
+.sfpp-guide :focus-visible,.sfpp-guide-spot :focus-visible{outline:2px solid #134c37;outline-offset:3px}
+.sfpp-guide-toggle:focus-visible{outline-offset:-5px}
+.sfpp-guide-spot{outline:3px solid #235c44;outline-offset:4px;scroll-margin-top:1rem}
+@media(max-width:770px){.sfpp-guide-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:500px){.sfpp-guide-grid{grid-template-columns:1fr}.sfpp-guide-body{padding:10px}.sfpp-guide-toggle{min-height:60px}}
+@media(prefers-reduced-motion:reduce){.sfpp-guide *,.sfpp-guide *::after{animation:none!important;scroll-behavior:auto!important}}
