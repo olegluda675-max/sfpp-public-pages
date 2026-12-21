@@ -223,3 +223,15 @@ if($("brief-form")){
 }
 
 headerNav();
+
+/* Track A: nav-more dropdown close */
+(() => {
+  const more = document.querySelector(".nav-more");
+  if (!more) return;
+  document.addEventListener("click", (e) => {
+    if (more.open && !more.contains(e.target)) more.open = false;
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && more.open) more.open = false;
+  });
+})();
