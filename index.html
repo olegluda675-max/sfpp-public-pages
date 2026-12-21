@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="color-scheme" content="only light">
   <meta name="theme-color" content="#0E2F23">
-  <meta name="description" content="Отраслевая ассоциация специализированных и функциональных пищевых продуктов. Россия и страны ЕАЭС: ТР ТС 021/2011, 022/2011, 027/2012, научная база РЭУ, ВГУИТ и РУДН.">
+  <meta name="description" content="Ассоциация «СФПП» — отраслевой союз разработчиков и производителей функциональных и специализированных продуктов в России и ЕАЭС. Научная база РЭУ, ВГУИТ, РУДН.">
   <meta name="robots" content="index,follow">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self'; font-src 'self'; script-src 'self' 'sha256-qUIil1A1rVUCHE2+o28HxIJ7ZPVUD9V0yHqZ95xRFbc='; style-src 'self'; connect-src 'none'; form-action 'none'; object-src 'none'; base-uri 'none'">
   <title>Ассоциация «СФПП» · Объединяем науку и производство</title>
@@ -22,29 +22,80 @@
   <meta name="twitter:title" content="Ассоциация «СФПП» · Объединяем науку и производство">
   <meta name="twitter:description" content="Отраслевая ассоциация специализированных и функциональных пищевых продуктов. Россия и страны ЕАЭС: ТР ТС 021/2011, 022/2011, 027/2012, научная база РЭУ, ВГУИТ и РУДН.">
   <meta name="twitter:image" content="https://xn--o1aaem.com/assets/og-sfpp.png">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/source-sans-3-cyrillic-400-normal.woff2">
+  <link rel="preload" as="font" type="font/woff2" crossorigin href="assets/fonts/source-serif-4-cyrillic-600-normal.woff2">
   <link rel="stylesheet" href="assets/site.css">
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "Ассоциация «СФПП»",
-  "alternateName": ["СФПП", "Союз разработчиков, производителей и дистрибьюторов специализированных и функциональных пищевых продуктов"],
-  "url": "https://xn--o1aaem.com/",
-  "logo": "https://xn--o1aaem.com/assets/logo.png",
-  "image": "https://xn--o1aaem.com/assets/og-sfpp.png",
-  "email": ["sfpp@sfpp.ru", "omosfpp@outlook.com"],
-  "telephone": "+7-495-222-55-18",
-  "foundingDate": "2026-01-12",
-  "address": {
-    "@type": "PostalAddress",
-    "streetAddress": "ул. Щепкина, д. 29",
-    "addressLocality": "Москва",
-    "addressCountry": "RU"
-  },
-  "areaServed": ["RU", "BY", "KZ", "AM", "KG"],
-  "sameAs": [
-    "https://t.me/sfpp_focus",
-    "https://companies.rbc.ru/id/1267700000545-assotsiatsiya-sfpp/"
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://xn--o1aaem.com/#organization",
+      "name": "Ассоциация «СФПП»",
+      "alternateName": [
+        "СФПП",
+        "Союз разработчиков, производителей и дистрибьюторов специализированных и функциональных пищевых продуктов"
+      ],
+      "url": "https://xn--o1aaem.com/",
+      "logo": "https://xn--o1aaem.com/assets/logo.png",
+      "image": "https://xn--o1aaem.com/assets/og-sfpp.png",
+      "email": [
+        "sfpp@sfpp.ru",
+        "omosfpp@outlook.com"
+      ],
+      "telephone": "+7-495-222-55-18",
+      "foundingDate": "2026-01-12",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Щепкина, д. 29",
+        "addressLocality": "Москва",
+        "addressCountry": "RU"
+      },
+      "areaServed": [
+        "RU",
+        "BY",
+        "KZ",
+        "AM",
+        "KG"
+      ],
+      "sameAs": [
+        "https://t.me/sfpp_focus",
+        "https://companies.rbc.ru/id/1267700000545-assotsiatsiya-sfpp/",
+        "https://omoeducation.online/",
+        "https://omoeducation.online/sfpp/",
+        "https://xn--d1achthjkdi0h.xn--p1ai/",
+        "https://xn--80ahca2bhagjll.xn--p1ai/",
+        "https://xn--80ahaefyxhn.tech/"
+      ],
+      "member": [
+        {
+          "@type": "Person",
+          "name": "Омельченко Олег Михайлович",
+          "jobTitle": "Исполнительный вице-президент Ассоциации «СФПП»",
+          "url": "https://omoeducation.online/",
+          "sameAs": [
+            "https://orcid.org/0009-0007-5850-1229",
+            "https://omoeducation.online/",
+            "https://xn--o1aaem.com/",
+            "https://omoeducation.online/sfpp/",
+            "https://xn--d1achthjkdi0h.xn--p1ai/",
+            "https://xn--80ahca2bhagjll.xn--p1ai/",
+            "https://xn--80ahaefyxhn.tech/"
+          ]
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://xn--o1aaem.com/#website",
+      "url": "https://xn--o1aaem.com/",
+      "name": "Ассоциация «СФПП»",
+      "inLanguage": "ru-RU",
+      "publisher": {
+        "@id": "https://xn--o1aaem.com/#organization"
+      }
+    }
   ]
 }
   </script>
@@ -56,20 +107,25 @@
   <div class="utility"><div class="wrap"><span>Основана 12 января 2026 · Москва · Россия и ЕАЭС</span><span><a href="mailto:sfpp@sfpp.ru">sfpp@sfpp.ru</a> · <a href="mailto:omosfpp@outlook.com">omosfpp@outlook.com</a> · <a href="tel:+74952225518">+7 495 222-55-18</a></span></div></div>
   <header class="site-header">
     <div class="wrap mast">
-      <a class="brand" href="index.html"><img src="assets/logo.png" alt="Ассоциация СФПП" width="58" height="58"><span><b>Ассоциация «СФПП»</b><small>Союз разработчиков, производителей и дистрибьюторов специализированных и функциональных пищевых продуктов</small></span></a>
+      <a class="brand" href="index.html"><img src="assets/logo.png" alt="Ассоциация СФПП" width="58" height="58" fetchpriority="high" decoding="async"><span><b>Ассоциация «СФПП»</b><small>Союз разработчиков, производителей и дистрибьюторов специализированных и функциональных пищевых продуктов</small></span></a>
       <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">Разделы</button>
       <nav id="site-nav" aria-label="Основная навигация">
         <a href="index.html" aria-current="page">Об Ассоциации</a>
         <a href="join.html">Вступить</a>
         <a href="members.html">Членам</a>
         <a href="strategy.html">Стратегия</a>
-        <a href="positions.html">Позиции</a>
-        <a href="science.html">Наука и регионы</a>
-        <a href="events.html">Мероприятия</a>
         <a href="news.html">Новости</a>
-        <a href="partners.html">Ресурсы</a>
-        <a href="documents.html">Документы</a>
         <a href="contacts.html">Контакты</a>
+        <details class="nav-more">
+          <summary>Ещё <span aria-hidden="true">▾</span></summary>
+          <div class="nav-more-menu">
+            <a href="positions.html">Позиции</a>
+            <a href="science.html">Наука и регионы</a>
+            <a href="events.html">Мероприятия</a>
+            <a href="partners.html">Ресурсы</a>
+            <a href="documents.html">Документы</a>
+          </div>
+        </details>
         <a class="nav-cta" href="join.html#brief-builder">Собрать бриф</a>
       </nav>
     </div>
@@ -139,8 +195,8 @@
 <section class="section leadership-section" id="leadership"><div class="wrap">
   <p class="kicker">Структура Ассоциации</p><h2>Руководство</h2>
   <div class="leadership stack-lg">
-    <article class="card leadership-card"><img class="leadership-portrait" src="assets/igor-minin.jpg" alt="Игорь Витальевич Минин" width="900" height="1200"><div><p class="kicker">Президент</p><h3>Игорь Витальевич Минин</h3><p>Представляет Ассоциацию, обеспечивает исполнение решений органов управления и ведёт работу с ключевыми партнёрами. Член Генерального совета «Деловой России».</p></div></article>
-    <article class="card leadership-card"><img class="leadership-portrait" src="assets/oleg-omelchenko.jpg" alt="Олег Михайлович Омельченко" width="900" height="1200"><div><p class="kicker">Исполнительный вице-президент</p><h3>Олег Михайлович Омельченко</h3><p>Координирует стратегию, проекты, взаимодействие с органами власти, институтами развития, регионами и вузами.</p></div></article>
+    <article class="card leadership-card"><img class="leadership-portrait" src="assets/igor-minin.jpg" alt="Игорь Витальевич Минин" width="900" height="1200" loading="lazy" decoding="async"><div><p class="kicker">Президент</p><h3>Игорь Витальевич Минин</h3><p>Представляет Ассоциацию, обеспечивает исполнение решений органов управления и ведёт работу с ключевыми партнёрами. Член Генерального совета «Деловой России».</p></div></article>
+    <article class="card leadership-card"><img class="leadership-portrait" src="assets/oleg-omelchenko.jpg" alt="Олег Михайлович Омельченко" width="900" height="1200" loading="lazy" decoding="async"><div><p class="kicker">Исполнительный вице-президент</p><h3>Олег Михайлович Омельченко</h3><p>Координирует стратегию, проекты, взаимодействие с органами власти, институтами развития, регионами и вузами.</p></div></article>
   </div>
   <p><a href="members.html#leadership">Структура и направления работы</a></p>
 </div></section>
