@@ -625,8 +625,15 @@ headerNav();
       }catch(e){ return null; }
     }
     var advisorVoiceLoading = null;
+    var advisorVoiceParts = ["advisor-voice-sfpp-00-greeting.js", "advisor-voice-sfpp-01-default.js", "advisor-voice-sfpp-02-nutriprotocol.js", "advisor-voice-sfpp-03-nutridossier.js", "advisor-voice-sfpp-04-neprostoeda.js", "advisor-voice-sfpp-05-podderzhka.js", "advisor-voice-sfpp-06-catalog.js", "advisor-voice-sfpp-07-science.js", "advisor-voice-sfpp-08-membership.js"];
+    function advisorVoiceDataReady(){
+      var d = window.SFPP_ADVISOR_VOICE_DATA;
+      if(!d) return false;
+      for(var k in advisorVoiceFiles){ if(!d[advisorVoiceFiles[k]]) return false; }
+      return true;
+    }
     function loadAdvisorVoiceData(done){
-      if(window.SFPP_ADVISOR_VOICE_DATA){ done(); return; }
+      if(advisorVoiceDataReady()){ done(); return; }
       if(advisorVoiceLoading){ advisorVoiceLoading.push(done); return; }
       advisorVoiceLoading = [done];
       var base = "";
@@ -635,11 +642,19 @@ headerNav();
         var src = scripts[i].getAttribute("src") || "";
         if(/(^|\/)assets\/site\.js(\?|#|$)/.test(src)){ base = src.replace(/site\.js(\?.*)?(#.*)?$/, ""); break; }
       }
-      var el = document.createElement("script");
-      el.src = base + "advisor-voice-data.js";
-      el.onload = function(){ var q = advisorVoiceLoading; advisorVoiceLoading = null; q.forEach(function(f){ f(); }); };
-      el.onerror = function(){ advisorVoiceLoading = null; };
-      document.head.appendChild(el);
+      var left = advisorVoiceParts.length;
+      advisorVoiceParts.forEach(function(name){
+        var el = document.createElement("script");
+        el.src = base + name;
+        el.onload = function(){
+          left--;
+          if(left > 0) return;
+          var q = advisorVoiceLoading; advisorVoiceLoading = null;
+          if(advisorVoiceDataReady()) q.forEach(function(f){ f(); });
+        };
+        el.onerror = function(){ left--; if(left === 0) advisorVoiceLoading = null; };
+        document.head.appendChild(el);
+      });
     }
     var advisorAudio = null;
     function advisorVoiceKey(text){
@@ -659,7 +674,7 @@ headerNav();
       }
       var file = advisorVoiceFiles[advisorVoiceKey(text)];
       if(!file || typeof window.Audio === "undefined") return;
-      if(!window.SFPP_ADVISOR_VOICE_DATA){
+      if(!advisorVoiceDataReady()){
         loadAdvisorVoiceData(function(){ if(ttsEnabled) speakText(text); });
         return;
       }
