@@ -1,0 +1,34 @@
+name: Save New Year cover
+on:
+  push:
+    branches:
+      - feat/new-year-2027-card
+    paths:
+      - '.new-year-cover.b64'
+permissions:
+  contents: write
+jobs:
+  save-cover:
+    if: github.ref == 'refs/heads/feat/new-year-2027-card'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Save and verify cover
+        run: |
+          set -euo pipefail
+          test "$GITHUB_REF" = "refs/heads/feat/new-year-2027-card"
+          git switch feat/new-year-2027-card
+          base64 --decode .new-year-cover.b64 > assets/new-year-2027-card-cover.png
+          echo "b568792dc0b4add65753195f93aeddf87bc2430ad3602a3cbcea7cb48b6e869b  assets/new-year-2027-card-cover.png" | sha256sum --check
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .new-year-cover.b64
+          git add assets/new-year-2027-card-cover.png
+          git commit -m "Обложка новогодней открытки 2027"
+          git push origin HEAD:refs/heads/feat/new-year-2027-card
+      - name: Remove temporary workflow
+        run: |
+          set -euo pipefail
+          git rm .github/workflows/new-year-cover.yml
+          git commit -m "Удалить временный процесс сохранения обложки"
+          git push origin HEAD:refs/heads/feat/new-year-2027-card
