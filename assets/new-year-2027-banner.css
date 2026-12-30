@@ -1,0 +1,12 @@
+.ny2027-banner .ny2027-inner{width:min(1180px,calc(100% - 48px));margin-inline:auto}
+.ny2027-banner{background:#0E2F23;color:#fff;border-bottom:2px solid #C5A265;padding:20px 0}
+.ny2027-banner[hidden]{display:none!important}
+.ny2027-inner{display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ny2027-banner strong{display:block;font-size:25px;line-height:1.25;color:#F6E2A8;font-family:'Source Serif 4',Georgia,serif}
+.ny2027-banner p{margin:5px 0 0;color:#fff;font-size:16px;line-height:1.4}
+.ny2027-banner a{display:inline-block;background:#F6E2A8;color:#0E2F23;padding:11px 18px;border-radius:999px;text-decoration:none;font-weight:600;line-height:1.3}
+.ny2027-banner a:hover{background:#fff}
+.ny2027-banner a:focus-visible{outline:3px solid #fff;outline-offset:3px}
+@media(max-width:600px){.ny2027-banner{padding:16px 0}.ny2027-inner{gap:12px}.ny2027-banner strong{font-size:22px}}
+
+@media(max-width:600px){.ny2027-banner .ny2027-inner{width:calc(100% - 32px)}}
